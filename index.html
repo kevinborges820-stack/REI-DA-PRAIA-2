@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rei do SAARA — Coleção Verão 2026</title>
+    <title>Rei do Saara — Coleção Verão 2026</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
@@ -764,10 +764,8 @@
     </footer>
 
     <script>
-        // Substitua pelo número real com DDI 55 + DDD + número
         const WHATSAPP_NUMERO = "5521999999999";
 
-        // Cole aqui o link direto (.jpg/.png) ou nome do arquivo subido no GitHub para cada uma das 4 fotos
         const catalogo = [
             {
                 id: 1,
@@ -775,7 +773,7 @@
                 categoria: "Conjuntos",
                 selo: "Destaque",
                 preco: "R$ 119,90",
-                imagem: "COLE_AQUI_O_LINK_DIRETO_DA_FOTO_1",
+                imagem: "Screenshot_20261214_130954_Google.jpg",
                 resumo: "Camisa amarela temática, biquíni amarelo com verde e leque.",
                 descricao: "Conjunto temático vibrante com camisa amarela, biquíni verde e amarelo e leque para aproveitar o dia com destaque."
             },
@@ -785,7 +783,7 @@
                 categoria: "Biquínis",
                 selo: "Mais pedido",
                 preco: "R$ 89,90",
-                imagem: "COLE_AQUI_O_LINK_DIRETO_DA_FOTO_2",
+                imagem: "Screenshot_20261214_130557_Google.jpg",
                 resumo: "Tom rosé elegante com amarração frontal e ótimo caimento.",
                 descricao: "Biquíni em tom rosé com amarração frontal e modelagem confortável, ideal para praia, piscina e resort."
             },
@@ -795,7 +793,7 @@
                 categoria: "Moda Praia",
                 selo: "Novidade",
                 preco: "R$ 149,90",
-                imagem: "COLE_AQUI_O_LINK_DIRETO_DA_FOTO_3",
+                imagem: "Screenshot_20261214_130614_Google.jpg",
                 resumo: "Estampa tropical com quimono leve e visual de verão marcante.",
                 descricao: "Conjunto estampado com quimono fluido e opções de moda praia em vermelho e branco para composições completas."
             },
@@ -805,7 +803,7 @@
                 categoria: "Conjuntos",
                 selo: "Verão 2026",
                 preco: "R$ 129,90",
-                imagem: "COLE_AQUI_O_LINK_DIRETO_DA_FOTO_4",
+                imagem: "Screenshot_20261214_130630_Google.jpg",
                 resumo: "Conjunto verde com folhagem tropical, fresco e versátil.",
                 descricao: "Conjunto de verão em tom verde com estampa de folhagem, tecido leve e caimento solto para dias de sol."
             }
@@ -816,7 +814,7 @@
         let tamanhoAtual = "P";
 
         function gerarUrlWhatsApp(item, tamanho) {
-            const texto = Olá! Vim pelo site da *Rei do Saara* e tenho interesse no *${item.nome}* (${item.preco}) — Tamanho: *${tamanho}*;
+            const texto = Olá. Vim pelo site da *Rei do Saara* e tenho interesse no *${item.nome}* (${item.preco}) — Tamanho: *${tamanho}*;
             return https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(texto)};
         }
 
