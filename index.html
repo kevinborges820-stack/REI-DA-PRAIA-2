@@ -1,11 +1,11 @@
- L: <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rei da Praia | Moda & Acessórios</title>
+    <title>Rei do Saara — Verão 2026</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
         * {
             margin: 0;
@@ -14,147 +14,380 @@
             font-family: 'Plus Jakarta Sans', sans-serif;
         }
 
-        body {
-            background-color: #FAFAFA;
-            color: #1A1A1A;
-            line-height: 1.6;
+        :root {
+            --navy: #0B1F3A;
+            --navy-dark: #071426;
+            --sand: #F7F4EE;
+            --white: #FFFFFF;
+            --text: #18202C;
+            --muted: #64748B;
+            --whatsapp: #22C55E;
+            --whatsapp-hover: #16A34A;
+            --border: #E2E8F0;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        /* Topbar */
         header {
-            background: linear-gradient(135deg, #0A2540 0%, #1D3557 100%);
-            color: white;
+            background-color: var(--navy);
+            color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .nav-wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .brand {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            color: var(--white);
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+        }
+
+        nav a {
+            color: rgba(255, 255, 255, 0.86);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: var(--white);
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             text-align: center;
             padding: 4rem 1.5rem;
-            border-bottom: 4px solid #00F5D4;
+            color: var(--white);
+            background:
+                linear-gradient(180deg, rgba(11, 31, 58, 0.58) 0%, rgba(11, 31, 58, 0.72) 100%),
+                url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
         }
 
-        header h1 {
+        .hero-content {
+            max-width: 720px;
+        }
+
+        .hero h1 {
             font-family: 'Outfit', sans-serif;
-            font-size: 3rem;
-            letter-spacing: -1px;
-            margin-bottom: 0.5rem;
+            font-size: clamp(2.1rem, 5vw, 3.4rem);
+            font-weight: 800;
+            letter-spacing: 0.02em;
+            line-height: 1.1;
+            margin-bottom: 0.9rem;
+            text-transform: uppercase;
         }
 
-        header p {
-            font-size: 1.15rem;
-            color: #E2E8F0;
-            max-width: 600px;
-            margin: 0 auto;
+        .hero p {
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.92);
+            margin-bottom: 1.75rem;
         }
 
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.9rem;
+            justify-content: center;
+        }
+
+        .btn-dark {
+            background-color: var(--navy-dark);
+            color: var(--white);
+            padding: 0.85rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-dark:hover {
+            background-color: #132c4e;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: rgba(255, 255, 255, 0.12);
+            color: var(--white);
+            padding: 0.85rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(4px);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(255, 255, 255, 0.22);
+            transform: translateY(-2px);
+        }
+
+        /* Vitrine */
         .container {
             max-width: 1200px;
             margin: 0 auto;
-            padding: 4rem 1.5rem;
+            padding: 3.5rem 1.5rem 4.5rem;
         }
 
         .section-title {
             font-family: 'Outfit', sans-serif;
-            font-size: 2rem;
-            text-align: center;
-            margin-bottom: 3rem;
-            color: #0A2540;
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 1.8rem;
         }
 
-        .produtos {
+        .grid-produtos {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+            gap: 1.5rem;
         }
 
         .card {
-            background: white;
-            border-radius: 16px;
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
             overflow: hidden;
-            border: 1px solid #E2E8F0;
-            box-shadow: 0 10px 30px -10px rgba(0,0,0,0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
             display: flex;
             flex-direction: column;
+            box-shadow: 0 8px 24px rgba(11, 31, 58, 0.06);
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
         }
 
         .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px -15px rgba(0,0,0,0.1);
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(11, 31, 58, 0.11);
         }
 
-        .card-img {
-            height: 220px;
-            background: linear-gradient(135deg, #F1F5F9 0%, #E2E8F0 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 4rem;
-            position: relative;
+        .card-media {
+            width: 100%;
+            height: 270px;
+            background-color: #F1F5F9;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
         }
 
         .card-body {
-            padding: 1.5rem;
-            flex-grow: 1;
+            padding: 1.1rem;
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
+            gap: 0.45rem;
+            flex-grow: 1;
         }
 
         .card-title {
             font-family: 'Outfit', sans-serif;
-            font-size: 1.3rem;
+            font-size: 1.05rem;
             font-weight: 700;
-            margin-bottom: 0.5rem;
-            color: #0A2540;
+            color: var(--text);
+            cursor: pointer;
         }
 
-        .card-desc {
-            font-size: 0.95rem;
-            color: #64748B;
-            margin-bottom: 1.5rem;
-        }
-
-        .card-footer {
-            border-top: 1px solid #F1F5F9;
-            padding-top: 1rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
+        .card-title:hover {
+            color: var(--navy);
+            text-decoration: underline;
         }
 
         .card-price {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 0.4rem;
+        }
+
+        .btn-wpp {
+            margin-top: auto;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            padding: 0.78rem 1rem;
+            background-color: var(--whatsapp);
+            color: var(--white);
+            font-weight: 700;
+            font-size: 0.92rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-wpp:hover {
+            background-color: var(--whatsapp-hover);
+        }
+
+        /* Modal do Produto */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(7, 20, 38, 0.68);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            z-index: 100;
+        }
+
+        .modal-backdrop.aberto {
+            display: flex;
+        }
+
+        .modal-box {
+            background-color: var(--white);
+            border-radius: 14px;
+            max-width: 680px;
+            width: 100%;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            position: relative;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 0.75rem;
+            right: 0.75rem;
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background-color: var(--white);
+            color: var(--text);
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            z-index: 5;
+        }
+
+        .modal-img {
+            background-color: #F1F5F9;
+            min-height: 290px;
+        }
+
+        .modal-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .modal-info {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+
+        .modal-info h3 {
             font-family: 'Outfit', sans-serif;
             font-size: 1.4rem;
-            font-weight: 700;
-            color: #0A2540;
+            color: var(--navy);
+            padding-right: 1.5rem;
         }
 
-        .btn-comprar {
-            display: inline-block;
-            background-color: #25D366;
-            color: white;
-            padding: 0.8rem 1.4rem;
-            font-size: 0.95rem;
+        .modal-price {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--text);
+        }
+
+        .tamanhos-label {
+            font-size: 0.85rem;
             font-weight: 600;
-            text-decoration: none;
-            border-radius: 50px;
-            transition: background-color 0.2s, transform 0.2s;
-            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+            color: var(--muted);
+            margin-bottom: 0.35rem;
+            display: block;
         }
 
-        .btn-comprar:hover {
-            background-color: #20BA5A;
-            transform: scale(1.02);
+        .tamanhos-grupo {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .btn-tamanho {
+            min-width: 42px;
+            padding: 0.45rem 0.75rem;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            background-color: var(--white);
+            color: var(--text);
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .btn-tamanho.ativo {
+            background-color: var(--navy);
+            color: var(--white);
+            border-color: var(--navy);
+        }
+
+        .modal-desc {
+            font-size: 0.92rem;
+            color: var(--muted);
         }
 
         footer {
+            background-color: var(--navy);
+            color: rgba(255, 255, 255, 0.8);
             text-align: center;
-            padding: 3rem;
-            background-color: #0F172A;
-            color: #94A3B8;
+            padding: 2rem 1.5rem;
             font-size: 0.9rem;
-            margin-top: 4rem;
         }
 
-        @media (max-width: 768px) {
-            header h1 {
-                font-size: 2.2rem;
+        @media (max-width: 680px) {
+            .modal-box {
+                grid-template-columns: 1fr;
+            }
+            .modal-img {
+                height: 240px;
+            }
+            nav {
+                gap: 0.75rem;
+                font-size: 0.82rem;
             }
         }
     </style>
@@ -162,76 +395,741 @@
 <body>
 
     <header>
-        <h1>Rei da Praia</h1>
-        <p>A moda e os acessórios certos para viver o verão com estilo e conforto.</p>
+        <div class="nav-wrap">
+            <a href="#" class="brand">REI DO SAARA</a>
+            <nav>
+                <a href="#colecao">Início</a>
+                <a href="#colecao">Coleções</a>
+                <a href="#colecao">Biquínis</a>
+                <a href="#colecao">Moda Praia</a>
+                <a href="#colecao">Acessórios</a>
+                <a href="#rodape">Contato</a>
+            </nav>
+        </div>
     </header>
 
-    <div class="container">
-        <h2 class="section-title">Destaques da Temporada</h2>
-        <div class="produtos">
-            
-            <div class="card">
-                <div class="card-img">🩳</div>
-                <div class="card-body">
-                    <div>
-                        <h3 class="card-title">Bermuda Tactel Premium</h3>
-                        <p class="card-desc">Secagem ultra rápida, estampa tropical exclusiva e bolso de segurança com zíper.</p>
-                    </div>
-                    <div class="card-footer">
-                        <span class="card-price">R$ 69,90</span>
-                        <a href="https://wa.me/5521999999999?text=Olá,%20quero%20comprar%20a%20Bermuda%20Tactel%20Premium" target="_blank" class="btn-comprar">Pedir no WhatsApp</a>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>REI DO SAARA — VERÃO 2026</h1>
+            <p>Estilo, frescor e atitude para o seu dia de sol</p>
+            <div class="hero-actions">
+                <a href="#colecao" class="btn-dark">Ver Coleção</a>
+                <a id="link-fale-conosco" href="https://wa.me/5521999999999?text=Olá!%20Vim%20pelo%20site%20da%20Rei%20do%20Saara." target="_blank" class="btn-outline">Fale Conosco</a>
+            </div>
+        </div>
+    </section>
+
+    <main id="colecao" class="container">
+        <h2 class="section-title">Destaques da Coleção</h2>
+        <div id="vitrine" class="grid-produtos"></div>
+    </main>
+
+    <div id="modal-produto" class="modal-backdrop" onclick="fecharModalBackdrop(event)">
+        <div class="modal-box">
+            <button class="modal-close" type="button" onclick="fecharModal()" aria-label="Fechar">×</button>
+            <div class="modal-img">
+                <img id="modal-img" src="" alt="">
+            </div>
+            <div class="modal-info">
+                <h3 id="modal-nome"></h3>
+                <div id="modal-preco" class="modal-price"></div>
+                <div>
+                    <span class="tamanhos-label">Tamanho:</span>
+                    <div class="tamanhos-grupo">
+                        <button type="button" class="btn-tamanho ativo" onclick="selecionarTamanho(this, 'P')">P</button>
+                        <button type="button" class="btn-tamanho" onclick="selecionarTamanho(this, 'M')">M</button>
+                        <button type="button" class="btn-tamanho" onclick="selecionarTamanho(this, 'G')">G</button>
                     </div>
                 </div>
+                <p id="modal-desc" class="modal-desc"></p>
+                <button id="modal-btn-wpp" type="button" class="btn-wpp">Fazer Pedido via WhatsApp</button>
             </div>
-
-            <div class="card">
-                <div class="card-img">🕶️</div>
-                <div class="card-body">
-                    <div>
-                        <h3 class="card-title">Óculos de Sol Polarizado</h3>
-                        <p class="card-desc">Proteção UV400 total com armação leve ultra resistente à água salgada e maresia.</p>
-                    </div>
-                    <div class="card-footer">
-                        <span class="card-price">R$ 89,90</span>
-                        <a href="https://wa.me/5521999999999?text=Olá,%20quero%20comprar%20o%20Óculos%20de%20Sol%20Polarizado" target="_blank" class="btn-comprar">Pedir no WhatsApp</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-img">🩴</div>
-                <div class="card-body">
-                    <div>
-                        <h3 class="card-title">Chinelo Confort Praia</h3>
-                        <p class="card-desc">Solado anatômico antiderrapante projetado para máximo conforto na areia ou no calçadão.</p>
-                    </div>
-                    <div class="card-footer">
-                        <span class="card-price">R$ 49,90</span>
-                        <a href="https://wa.me/5521999999999?text=Olá,%20quero%20comprar%20o%20Chinelo%20Confort%20Praia" target="_blank" class="btn-comprar">Pedir no WhatsApp</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-img">🧢</div>
-                <div class="card-body">
-                    <div>
-                        <h3 class="card-title">Boné Aba Curva Surf</h3>
-                        <p class="card-desc">Tecido tecnológico respirável com ajuste traseiro e alta resistência ao sol e suor.</p>
-                    </div>
-                    <div class="card-footer">
-                        <span class="card-price">R$ 54,90</span>
-                        <a href="https://wa.me/5521999999999?text=Olá,%20quero%20comprar%20o%20Boné%20Aba%20Curva%20Surf" target="_blank" class="btn-comprar">Pedir no WhatsApp</a>
-                    </div>
-                </div>
-            </div>
-
         </div>
     </div>
 
-    <footer>
-        <p>Rei da Praia &copy; 2026 - Todos os direitos reservados</p>
+    <footer id="rodape">
+        <p>Rei do Saara — Verão 2026. Atendimento direto via WhatsApp.</p>
     </footer>
 
+    <script>
+        // Troque pelo número real da loja (ex: 5521999999999)
+        const WHATSAPP_NUMERO = "5521999999999";
+
+        // Coloque o nome/caminho das suas imagens enviadas (ex: "conjunto-lobacai.jpg")
+        const produtos = [
+            {
+                id: 1,
+                nome: "Conjunto Lobacai Brasil",
+                preco: "R$ 119,90",
+                imagem: "lobacai-brasil.jpg",
+                descricao: "Camisa amarela temática Brasil/lobo, biquíni amarelo com verde e leque para curtir o sol com estilo."
+            },
+            {
+                id: 2,
+                nome: "Biquíni Dusty Rose Comfort",
+                preco: "R$ 89,90",
+                imagem: "biquini-dusty-rose.jpg",
+                descricao: "Modelagem confortável em tom rosé com amarração frontal e caimento ajustável para praia ou piscina."
+            },
+            {
+                id: 3,
+                nome: "Conjunto Tropical Saara & Quimono",
+                preco: "R$ 149,90",
+                imagem: "conjunto-tropical-quimono.jpg",
+                descricao: "Conjunto estampado vibrante com quimono leve e opções de moda praia em vermelho e off-white."
+            },
+            {
+                id: 4,
+                nome: "Conjunto Resort Folhagem",
+                preco: "R$ 129,90",
+                imagem: "conjunto-resort-folhagem.jpg",
+                descricao: "Conjunto verde com estampa tropical de folhagem, tecido leve e fresco ideal para dias de praia."
+            }
+        ];
+
+        let produtoAtual = null;
+        let tamanhoSelecionado = "P";
+
+        document.getElementById("link-fale-conosco").href =
+            https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent("Olá! Quero falar com a equipe da Rei do Saara.")};
+
+        function montarLinkWhatsApp(produto, tamanho) {
+            const msg = Olá! Quero comprar o *${produto.nome}* (${produto.preco}) — Tamanho: *${tamanho}*;
+            return https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(msg)};
+        }
+
+        function renderizarProdutos() {
+            const vitrine = document.getElementById("vitrine");
+            vitrine.innerHTML = "";
+
+            produtos.forEach((prod, index) => {
+                const card = document.createElement("article");
+                card.className = "card";
+                card.innerHTML = `
+                    <div class="card-media" onclick="abrirModal(${index})">
+                        <img src="${prod.imagem}" alt="${prod.nome}">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title" onclick="abrirModal(${index})">${prod.nome}</h3>
+                        <div class="card-price">${prod.preco}</div>
+                        <button type="button" class="btn-wpp" onclick="comprarDireto(${index})">Comprar no WhatsApp</button>
+                    </div>
+                `;
+                vitrine.appendChild(card);
+            });
+        }
+
+        function comprarDireto(index) {
+            const prod = produtos[index];
+            window.open(montarLinkWhatsApp(prod, "P"), "_blank");
+        }
+
+        function abrirModal(index) {
+            produtoAtual = produtos[index];
+            tamanhoSelecionado = "P";
+
+            document.getElementById("modal-img").src = produtoAtual.imagem;
+            document.getElementById("modal-img").alt = produtoAtual.nome;
+            document.getElementById("modal-nome").textContent = produtoAtual.nome;
+            document.getElementById("modal-preco").textContent = produtoAtual.preco;
+            document.getElementById("modal-desc").textContent = produtoAtual.descricao;
+
+            const botoesTam = document.querySelectorAll(".btn-tamanho");
+            botoesTam.forEach((btn, i) => {
+                btn.classList.toggle("ativo", i === 0);
+            });
+
+            document.getElementById("modal-btn-wpp").onclick = () => {
+                window.open(montarLinkWhatsApp(produtoAtual, tamanhoSelecionado), "_blank");
+            };
+
+            document.getElementById("modal-produto").classList.add("aberto");
+        }
+
+        function selecionarTamanho(botao, tamanho) {
+            tamanhoSelecionado = tamanho;
+            document.querySelectorAll(".btn-tamanho").forEach((b) => b.classList.remove("ativo"));
+            botao.classList.add("ativo");
+        }
+
+        function fecharModal() {
+            document.getElementById("modal-produto").classList.remove("aberto");
+        }
+
+        function fecharModalBackdrop(event) {
+            if (event.target.id === "modal-produto") {
+                fecharModal();
+            }
+        }
+
+        renderizarProdutos();
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rei do Saara — Verão 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        :root {
+            --navy: #0B1F3A;
+            --navy-dark: #071426;
+            --sand: #F7F4EE;
+            --white: #FFFFFF;
+            --text: #18202C;
+            --muted: #64748B;
+            --whatsapp: #22C55E;
+            --whatsapp-hover: #16A34A;
+            --border: #E2E8F0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--sand);
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        /* Topbar */
+        header {
+            background-color: var(--navy);
+            color: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .nav-wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .brand {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            color: var(--white);
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+        }
+
+        nav a {
+            color: rgba(255, 255, 255, 0.86);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: var(--white);
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 4rem 1.5rem;
+            color: var(--white);
+            background:
+                linear-gradient(180deg, rgba(11, 31, 58, 0.58) 0%, rgba(11, 31, 58, 0.72) 100%),
+                url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+        }
+
+        .hero-content {
+            max-width: 720px;
+        }
+
+        .hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(2.1rem, 5vw, 3.4rem);
+            font-weight: 800;
+            letter-spacing: 0.02em;
+            line-height: 1.1;
+            margin-bottom: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.92);
+            margin-bottom: 1.75rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.9rem;
+            justify-content: center;
+        }
+
+        .btn-dark {
+            background-color: var(--navy-dark);
+            color: var(--white);
+            padding: 0.85rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-dark:hover {
+            background-color: #132c4e;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: rgba(255, 255, 255, 0.12);
+            color: var(--white);
+            padding: 0.85rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(4px);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(255, 255, 255, 0.22);
+            transform: translateY(-2px);
+        }
+
+        /* Vitrine */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3.5rem 1.5rem 4.5rem;
+        }
+
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 1.8rem;
+        }
+
+        .grid-produtos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 8px 24px rgba(11, 31, 58, 0.06);
+            transition: transform 0.22s ease, box-shadow 0.22s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(11, 31, 58, 0.11);
+        }
+
+        .card-media {
+            width: 100%;
+            height: 270px;
+            background-color: #F1F5F9;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-body {
+            padding: 1.1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            flex-grow: 1;
+        }
+
+        .card-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text);
+            cursor: pointer;
+        }
+
+        .card-title:hover {
+            color: var(--navy);
+            text-decoration: underline;
+        }
+
+        .card-price {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 0.4rem;
+        }
+
+        .btn-wpp {
+            margin-top: auto;
+            width: 100%;
+            border: none;
+            border-radius: 8px;
+            padding: 0.78rem 1rem;
+            background-color: var(--whatsapp);
+            color: var(--white);
+            font-weight: 700;
+            font-size: 0.92rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-wpp:hover {
+            background-color: var(--whatsapp-hover);
+        }
+
+        /* Modal do Produto */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(7, 20, 38, 0.68);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            z-index: 100;
+        }
+
+        .modal-backdrop.aberto {
+            display: flex;
+        }
+
+        .modal-box {
+            background-color: var(--white);
+            border-radius: 14px;
+            max-width: 680px;
+            width: 100%;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            position: relative;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 0.75rem;
+            right: 0.75rem;
+            width: 34px;
+            height: 34px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background-color: var(--white);
+            color: var(--text);
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            z-index: 5;
+        }
+
+        .modal-img {
+            background-color: #F1F5F9;
+            min-height: 290px;
+        }
+
+        .modal-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .modal-info {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+
+        .modal-info h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.4rem;
+            color: var(--navy);
+            padding-right: 1.5rem;
+        }
+
+        .modal-price {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--text);
+        }
+
+        .tamanhos-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--muted);
+            margin-bottom: 0.35rem;
+            display: block;
+        }
+
+        .tamanhos-grupo {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .btn-tamanho {
+            min-width: 42px;
+            padding: 0.45rem 0.75rem;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            background-color: var(--white);
+            color: var(--text);
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .btn-tamanho.ativo {
+            background-color: var(--navy);
+            color: var(--white);
+            border-color: var(--navy);
+        }
+
+        .modal-desc {
+            font-size: 0.92rem;
+            color: var(--muted);
+        }
+
+        footer {
+            background-color: var(--navy);
+            color: rgba(255, 255, 255, 0.8);
+            text-align: center;
+            padding: 2rem 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 680px) {
+            .modal-box {
+                grid-template-columns: 1fr;
+            }
+            .modal-img {
+                height: 240px;
+            }
+            nav {
+                gap: 0.75rem;
+                font-size: 0.82rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-wrap">
+            <a href="#" class="brand">REI DO SAARA</a>
+            <nav>
+                <a href="#colecao">Início</a>
+                <a href="#colecao">Coleções</a>
+                <a href="#colecao">Biquínis</a>
+                <a href="#colecao">Moda Praia</a>
+                <a href="#colecao">Acessórios</a>
+                <a href="#rodape">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>REI DO SAARA — VERÃO 2026</h1>
+            <p>Estilo, frescor e atitude para o seu dia de sol</p>
+            <div class="hero-actions">
+                <a href="#colecao" class="btn-dark">Ver Coleção</a>
+                <a id="link-fale-conosco" href="https://wa.me/5521999999999?text=Olá!%20Vim%20pelo%20site%20da%20Rei%20do%20Saara." target="_blank" class="btn-outline">Fale Conosco</a>
+            </div>
+        </div>
+    </section>
+
+    <main id="colecao" class="container">
+        <h2 class="section-title">Destaques da Coleção</h2>
+        <div id="vitrine" class="grid-produtos"></div>
+    </main>
+
+    <div id="modal-produto" class="modal-backdrop" onclick="fecharModalBackdrop(event)">
+        <div class="modal-box">
+            <button class="modal-close" type="button" onclick="fecharModal()" aria-label="Fechar">×</button>
+            <div class="modal-img">
+                <img id="modal-img" src="" alt="">
+            </div>
+            <div class="modal-info">
+                <h3 id="modal-nome"></h3>
+                <div id="modal-preco" class="modal-price"></div>
+                <div>
+                    <span class="tamanhos-label">Tamanho:</span>
+                    <div class="tamanhos-grupo">
+                        <button type="button" class="btn-tamanho ativo" onclick="selecionarTamanho(this, 'P')">P</button>
+                        <button type="button" class="btn-tamanho" onclick="selecionarTamanho(this, 'M')">M</button>
+                        <button type="button" class="btn-tamanho" onclick="selecionarTamanho(this, 'G')">G</button>
+                    </div>
+                </div>
+                <p id="modal-desc" class="modal-desc"></p>
+                <button id="modal-btn-wpp" type="button" class="btn-wpp">Fazer Pedido via WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <footer id="rodape">
+        <p>Rei do Saara — Verão 2026. Atendimento direto via WhatsApp.</p>
+    </footer>
+
+    <script>
+        // Troque pelo número real da loja (ex: 5521999999999)
+        const WHATSAPP_NUMERO = "5521999999999";
+
+        // Coloque o nome/caminho das suas imagens enviadas (ex: "conjunto-lobacai.jpg")
+        const produtos = [
+            {
+                id: 1,
+                nome: "Conjunto Lobacai Brasil",
+                preco: "R$ 119,90",
+                imagem: "lobacai-brasil.jpg",
+                descricao: "Camisa amarela temática Brasil/lobo, biquíni amarelo com verde e leque para curtir o sol com estilo."
+            },
+            {
+                id: 2,
+                nome: "Biquíni Dusty Rose Comfort",
+                preco: "R$ 89,90",
+                imagem: "biquini-dusty-rose.jpg",
+                descricao: "Modelagem confortável em tom rosé com amarração frontal e caimento ajustável para praia ou piscina."
+            },
+            {
+                id: 3,
+                nome: "Conjunto Tropical Saara & Quimono",
+                preco: "R$ 149,90",
+                imagem: "conjunto-tropical-quimono.jpg",
+                descricao: "Conjunto estampado vibrante com quimono leve e opções de moda praia em vermelho e off-white."
+            },
+            {
+                id: 4,
+                nome: "Conjunto Resort Folhagem",
+                preco: "R$ 129,90",
+                imagem: "conjunto-resort-folhagem.jpg",
+                descricao: "Conjunto verde com estampa tropical de folhagem, tecido leve e fresco ideal para dias de praia."
+            }
+        ];
+
+        let produtoAtual = null;
+        let tamanhoSelecionado = "P";
+
+        document.getElementById("link-fale-conosco").href =
+            https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent("Olá! Quero falar com a equipe da Rei do Saara.")};
+
+        function montarLinkWhatsApp(produto, tamanho) {
+            const msg = Olá! Quero comprar o *${produto.nome}* (${produto.preco}) — Tamanho: *${tamanho}*;
+            return https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(msg)};
+        }
+
+        function renderizarProdutos() {
+            const vitrine = document.getElementById("vitrine");
+            vitrine.innerHTML = "";
+
+            produtos.forEach((prod, index) => {
+                const card = document.createElement("article");
+                card.className = "card";
+                card.innerHTML = `
+                    <div class="card-media" onclick="abrirModal(${index})">
+                        <img src="${prod.imagem}" alt="${prod.nome}">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title" onclick="abrirModal(${index})">${prod.nome}</h3>
+                        <div class="card-price">${prod.preco}</div>
+                        <button type="button" class="btn-wpp" onclick="comprarDireto(${index})">Comprar no WhatsApp</button>
+                    </div>
+                `;
+                vitrine.appendChild(card);
+            });
+        }
+
+        function comprarDireto(index) {
+            const prod = produtos[index];
+            window.open(montarLinkWhatsApp(prod, "P"), "_blank");
+        }
+
+        function abrirModal(index) {
+            produtoAtual = produtos[index];
+            tamanhoSelecionado = "P";
+
+            document.getElementById("modal-img").src = produtoAtual.imagem;
+            document.getElementById("modal-img").alt = produtoAtual.nome;
+            document.getElementById("modal-nome").textContent = produtoAtual.nome;
+            document.getElementById("modal-preco").textContent = produtoAtual.preco;
+            document.getElementById("modal-desc").textContent = produtoAtual.descricao;
+
+            const botoesTam = document.querySelectorAll(".btn-tamanho");
+            botoesTam.forEach((btn, i) => {
+                btn.classList.toggle("ativo", i === 0);
+            });
+
+            document.getElementById("modal-btn-wpp").onclick = () => {
+                window.open(montarLinkWhatsApp(produtoAtual, tamanhoSelecionado), "_blank");
+            };
+
+            document.getElementById("modal-produto").classList.add("aberto");
+        }
+
+        function selecionarTamanho(botao, tamanho) {
+            tamanhoSelecionado = tamanho;
+            document.querySelectorAll(".btn-tamanho").forEach((b) => b.classList.remove("ativo"));
+            botao.classList.add("ativo");
+        }
+
+        function fecharModal() {
+            document.getElementById("modal-produto").classList.remove("aberto");
+        }
+
+        function fecharModalBackdrop(event) {
+            if (event.target.id === "modal-produto") {
+                fecharModal();
+            }
+        }
+
+        renderizarProdutos();
+    </script>
 </body>
 </html>
